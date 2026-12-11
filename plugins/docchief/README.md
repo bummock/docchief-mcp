@@ -77,8 +77,8 @@ To remove access, delete the `docchief` server in Cursor's MCP settings.
 | `list_space_events` | Lists dated events such as issuances, appointments, grants and transfers. |
 | `list_space_contracts` | Lists the agreements in a dataroom, with the governing law, the dates, the parties, the signature blocks and a signature status. Filters by party, governing law, category, signature status and document. |
 | `list_space_relationships` | Lists relationships between parties, such as shareholdings and board seats. |
-| `list_watches` | Lists the health checks on a dataroom and whether each one has been generated. |
-| `get_watch_section` | Returns the Cap Table Health Check findings for one subject. |
+| `list_watches` | Lists the watches on a dataroom (standing analyses, such as the DD Readiness check) and whether each one has been generated. |
+| `get_watch_section` | Returns the DD Readiness check findings for one subject. |
 | `get_docchief_updates` | Returns DocChief product news and tips. |
 | `send_feedback_to_docchief` | Sends your feedback or a bug report to the DocChief team. The agent calls it only when you ask. |
 
